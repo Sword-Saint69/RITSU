@@ -7,16 +7,9 @@ A beautiful desktop widget that displays your current Spotify playback status, b
 </p>
 
 <p align="center">
-  <img src="docs/screenshot.png" alt="App Screenshot" width="300">
+  <img src="docs/screenshot.png" alt="App Screenshot" width="500">
 </p>
 
-<div align="center">
-
-| Dark Mode | Light Mode |
-| --- | --- |
-| ![Dark Mode Screenshot](docs/screenshot-dark.png) | ![Light Mode Screenshot](docs/screenshot-light.png) |
-
-</div>
 
 ## Features
 
@@ -45,7 +38,7 @@ A beautiful desktop widget that displays your current Spotify playback status, b
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Sword-Saint69/RITSU
    cd Ritsu
    ```
 
